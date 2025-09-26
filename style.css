@@ -1,0 +1,95 @@
+/* customização dos cubos */
+.cubo {
+    width: 50px;
+    height: 50px;
+    background-color: #6056f0;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+ }
+
+/*customização das linhas*/
+
+.linha1, .linha2, .linha3, .linha4, .linha5, 
+.linha6, .linha7, .linha8, .linha9, .linha10 {
+    display: flex;
+    padding: 10px;
+    background-color: rgb(238, 232, 232);
+}
+
+
+.linha1 {
+    justify-content: flex-start;
+    align-items: center;
+}
+.linha2 {
+    justify-content: center;
+    align-items: flex-start;
+}
+.linha3 {
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.linha4 {
+    justify-content: space-between;
+    align-items: center;
+}
+.linha5 {
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.linha6 {
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+.linha7 {
+    flex-direction: center;
+    justify-content: center;
+    align-items: center;
+    
+}
+.linha8 {
+    justify-content: space-between;
+    flex-direction: row-reverse;
+}
+.linha9 {
+    justify-content: space-around;
+    align-items: flex-start;
+    
+}
+.linha10 {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
